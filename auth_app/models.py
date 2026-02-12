@@ -33,13 +33,3 @@ class Users(AbstractBaseUser):
     def __str__(self):
         return f"{self.first_name} {self.last_name}"
 
-
-
-# My Notes:
-"""
-normalize_email() = The helper for fixing any Uppercases in email like '@GMAIL.COM' or for not allowing duplicates
-It is for checking or making the email valid like this 'user@gmail.com', 'user@example.com'
-
-objects = UserManager() -> Without it, Django won't know to use my special create_user(), and create_superuser() methods
-
-"""
